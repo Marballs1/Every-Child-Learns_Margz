@@ -1,0 +1,320 @@
+body {
+    background-color: #ffffff;
+    font-family: tahoma;
+
+}
+#wrapper {
+    width: 60%;
+    margin: 0px auto;
+    background-color: rgb(255, 255, 255);
+    font-family:Tahoma;
+    padding: 0 0 400px 0;
+    border: 1px solid rgb(212, 212, 212);
+    padding: 0 0 650px;
+
+} 
+
+div.top {
+  background-color: rgb(189, 189, 189);
+  width: 100%;
+  position: relative;
+  bottom:20px;
+  padding: 20px 0 20px 0;
+}
+
+#logo {
+    width: 200px;
+    position: relative;
+    top: 10px;
+    left:25%;
+    margin: 10px 0px;
+    display: block;
+}
+
+nav {
+    position: relative;
+    bottom: 70px;
+    left:35%;
+    border-radius: 12px;
+    margin: 0 auto;
+    
+}
+
+#navi {
+  display: flex;
+  list-style: none;
+}
+
+.navi-item {
+  margin: 0 5px;
+  position: relative;
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 17px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  padding: 10px 10px;
+  background-color: white;
+  border-radius: 5px;
+}
+
+#navi a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;  
+  color: #000000;
+  transition: all 0.5s ease;
+}
+
+#navi a:hover,
+#navi a:focus,
+#navi a:active {
+  text-decoration: none;  
+  color: #cf0000;  
+  transform: translateY(-3px); 
+  background-color: rgb(255, 149, 149);
+}
+
+#navi a:visited {
+  color: rgb(199, 4, 4);
+}
+
+
+#index {
+    margin:1px 3px;
+}
+#inspo {
+    margin:1px 3px;
+}
+#involve {
+    margin:1px 3px;
+}
+#aboutus {
+    margin:1px 3px;
+}
+
+#EDUS {
+  color: rgb(255, 255, 255);
+  background-color: rgb(214, 42, 42);
+  Float: left;
+  position: relative;
+  left: 50px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+  bottom: 420px;
+  border-radius: 10px;
+  padding: 5px;
+  transition: all 1.9s ease;
+}
+
+#EDUS:hover {
+    color: rgb(255, 223, 135);
+}
+
+
+#sdg4{
+  float: right;
+  position: relative;
+  left:40px;
+  margin-right: 10px;
+  border-radius: 10px;
+}
+
+div.A {
+  color: rgb(156, 156, 156);
+  width: 900px;
+  Font-size: 19px;
+  text-align: justify;
+  padding: 20px 30px 20px 20px;
+  position: relative;
+  left: 100px;
+  bottom: 10px;
+  Transition: all 1s ease-out;
+}
+
+div.A:hover{
+  background-color: rgb(255, 255, 255);
+  Color: rgb(0, 0, 0);
+  width:890px;
+  border-radius: 10px;
+}
+
+
+#EDU {
+  color: rgb(255, 255, 255);
+  background-color: rgb(214, 42, 42);
+  Float: left;
+  left: 375px;
+  bottom:250px;
+  width: 60%;
+  text-align: center;
+  position: relative;
+  bottom: 10px;
+  border-radius: 10px;
+  padding: 5px;
+  transition: all 1.9s ease;
+}
+
+
+
+.B {
+    width: 250px;
+    float: left;
+    position: relative; 
+    bottom: 40px;
+    left: 50px;
+   text-align: center;
+    font-size: 18px;
+    padding: 20px;
+    margin: 3px 20px;
+    color: rgb(255, 255, 255);
+    background-color:  rgb(3, 26, 128);
+    border-radius: 20px;    
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 1s ease; 
+ 
+}
+
+.C {
+    width: 250px;
+    float: left;
+    position: relative; 
+     bottom: 40px;
+    left: 50px;
+     text-align: center;
+    font-size: 18px;
+    padding: 20px;
+    margin: 3px 20px;
+    color: rgb(255, 255, 255);
+    background-color:rgb(3, 26, 128);
+    border-radius: 20px;    
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.5s ease; 
+    
+
+}
+
+.D {
+   width: 250px;
+    float: left;
+    position: relative; 
+      bottom: 40px;
+     left: 50px;
+    text-align: center;
+    font-size: 18px;
+    padding: 20px;
+    margin: 3px 20px;
+    color: rgb(255, 255, 255);
+    background-color:rgb(3, 26, 128);
+    border-radius: 20px;    
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.5s ease; 
+}
+
+section:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  background-color: rgb(52, 147, 255);
+  color: rgb(255, 255, 255);
+}
+
+.click {
+  background-color: rgb(11, 98, 170);
+  color:rgb(157, 223, 253);
+  border-radius:2px;
+  padding:10px;
+}
+.click:visited{
+  color: rgb(157, 223, 253);
+}
+
+#video {
+  Clear:left;
+  position: relative;
+  top: 40px;
+  left: 25%;
+  
+}
+
+.para {
+  float: left;
+  clear:left;
+  position: relative;
+  left: 25%;
+  top: 10px;
+  width: 47%;
+  color: rgb(124, 124, 124);
+  background-color: rgb(255, 248, 206);
+  border-radius: 10px;
+  font-size: 20px;
+  text-align: justify;
+  padding: 25px;
+  transition: all 1s ease;
+}
+
+.para:hover{
+  Color: rgb(0, 0, 0);
+  background-color: rgb(255, 250, 187);
+  width: 47.5%;
+}
+
+footer {
+  position: absolute;
+  top:2150px;
+  width: 100%;
+  height: 370px;
+  background-color: black;
+  color: white;
+  font-size: 18px;
+  transition: all 1s ease;
+}
+
+footer:hover {
+  background-color: rgb(3, 92, 194);
+  transform: translateY(-6px);
+  
+}
+.reco {
+  float: left;
+  position: relative; 
+  left: 250px;
+  top: 50px;
+  width: 400px;
+  padding: 20px;
+}
+.web {
+  float: left;
+  position: relative; 
+  left: 250px;
+  top: 50px;
+  width: 400px;
+  padding: 20px;
+ 
+}
+.contact {
+  Float: left;
+   position: relative; 
+  top: 50px;
+  left: 300px;
+  width: 400px;
+  padding: 20px;
+}
+
+a:link {
+  text-decoration: none;
+  list-style-type: none;   
+  color: white;
+  transition: color 1s ease;
+
+}
+
+a:hover {
+    color: #460303;
+}
+a:active {
+   background-color: rgb(255, 255, 255);
+}
+a:visited {
+    color: rgb(206, 226, 255);
+}
+
